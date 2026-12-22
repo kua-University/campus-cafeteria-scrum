@@ -47,7 +47,8 @@ Git, GitHub Issues, GitHub Projects, Pull Requests, HTML, CSS, and JavaScript.
 
 ## Run the starter app
 Open `index.html` in a web browser. This is a front-end demonstration only; it does not send real orders or accept payments.
-System Features
+
+##  System Features
 
 The Campus Cafeteria Ordering System is designed to make food ordering easier and more convenient for university students.
 
@@ -59,7 +60,7 @@ Main features include:
 - Update Basket: Students can change quantities or remove selected items.
 - Order Summary: Students can review their selected meals and the total price.
 
-Functional Requirements
+## Functional Requirements
 
 The system should:
 
@@ -70,14 +71,14 @@ The system should:
 5. Calculate the total cost of selected meals.
 6. Display an order summary.
 
-Non-Functional Requirements
+##  Non-Functional Requirements
 
 - Usability: The system should be easy to understand and use.
 - Performance: Pages should load within a reasonable time.
 - Reliability: The system should display accurate meal and order information.
 - Maintainability: The code should be organized and easy to update.
 
-Future Improvements
+##  Future Improvements
 
 Possible future improvements include:
 
