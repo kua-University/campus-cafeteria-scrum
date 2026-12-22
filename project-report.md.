@@ -50,3 +50,32 @@ Live Website: https://kua-university.github.io/campus-cafeteria-scrum/
 9. Conclusion
 
 The project demonstrates how basic web technologies and Scrum project management can be used to develop and publish a cafeteria ordering interface. It is a demonstration system and does not process real payments or submit orders to a cafeteria.
+
+10. Challenges and Solutions
+
+During the development of the Campus Cafeteria Management System, the team identified some challenges:
+
+- Menu Management: Organizing meal names and prices clearly.
+- Order Calculation: Calculating the total cost of selected meals.
+- Website Design: Creating a simple and user-friendly interface.
+
+To address these challenges, HTML, CSS, and JavaScript were used to organize the menu, improve the website design, and calculate order totals automatically.
+
+11. System Limitations
+
+The current version of the system has some limitations:
+
+- It does not support real online payments.
+- It does not include student account registration.
+- It does not provide real-time order tracking.
+- It is mainly a front-end demonstration.
+
+12. Future Enhancements
+
+The system could be improved in the future by adding:
+
+- Student registration and login.
+- Online payment integration.
+- An administrator dashboard.
+- Real-time order tracking.
+- Database integration for storing meal and order information.
