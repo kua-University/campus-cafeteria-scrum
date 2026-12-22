@@ -4,7 +4,7 @@
 A simple web app concept that helps students view cafeteria meals, add items to a basket, and see an order summary.
 
 ## Product Goal
-Make it easier for students to browse the campus cafeteria menu and prepare an order summary before visiting the cafeteria.
+Make it easier for students to search the campus cafeteria menu and prepare an order summary before visiting the cafeteria.
 
 ## Sprint Goal
 Deliver a usable first version of the cafeteria menu with meal listings, a basket, and an order summary.
