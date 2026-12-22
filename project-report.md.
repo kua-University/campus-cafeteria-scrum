@@ -1,0 +1,52 @@
+Campus Cafeteria Management System
+
+1. Introduction
+
+The Campus Cafeteria Management System is a web-based demonstration designed to help students view cafeteria meals, check prices, and prepare their food order summary.
+
+2. Problem Statement
+
+Students may experience difficulties viewing available meals, comparing prices, and organizing their food orders efficiently.
+
+3. Project Objectives
+
+- Display available cafeteria meals and prices.
+- Allow students to add meals to a basket.
+- Enable users to adjust quantities.
+- Calculate the total order cost.
+- Prepare an order summary.
+
+4. Technologies Used
+
+- HTML – Website structure
+- CSS – Website styling and layout
+- JavaScript – Interactive functionality
+- GitHub – Version control and project management
+- GitHub Pages – Website deployment
+
+5. System Features
+
+- Cafeteria menu
+- Meal prices in Ethiopian Birr (ETB)
+- Add to basket functionality
+- Quantity adjustment
+- Automatic total calculation
+- Order summary demonstration
+
+6. Scrum Methodology
+
+GitHub Projects was used to organize the project using a Scrum-style board. Six user stories were created as GitHub Issues and tracked on the board.
+
+7. Testing
+
+The published website was tested by viewing the menu, adding meals to the basket, changing quantities, checking the total, and preparing an order summary.
+
+8. Deployment
+
+The website was published using GitHub Pages.
+
+Live Website: https://kua-university.github.io/campus-cafeteria-scrum/
+
+9. Conclusion
+
+The project demonstrates how basic web technologies and Scrum project management can be used to develop and publish a cafeteria ordering interface. It is a demonstration system and does not process real payments or submit orders to a cafeteria.
