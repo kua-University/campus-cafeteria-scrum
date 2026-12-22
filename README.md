@@ -9,20 +9,16 @@ Make it easier for students to browse the campus cafeteria menu and prepare an o
 ## Sprint Goal
 Deliver a usable first version of the cafeteria menu with meal listings, a basket, and an order summary.
 
-## Scrum team
-Replace the placeholders below with your real group members and GitHub usernames.
-
-| Person | Scrum responsibility | Development team |
+#scrum team
+| Person | Scrum Responsibility | Development Team |
 |---|---|---|
-| [Name 1] | Product Owner | Management / may also develop |
-| [Name 2] | Scrum Master | Management / may also develop |
-| [Name 3] | Developer | Development Team 1 |
-| [Name 4] | Developer | Development Team 1 |
-| [Name 5] | Developer | Development Team 2 |
-| [Name 6] | Developer | Development Team 2 |
+| Frehiwet Nanes (0712/18) | Product Owner | Management |
+| Frehiwot Belay (0713/18) | Scrum Master | Management |
+| Fedi Adugna (0655/18) | Developer | Development Team 1 |
+| Eyerusalem Atnafu (0599/18) | Developer | Development Team 1 |
 
-**Development Team 1:** [Names 3 and 4]  
-**Development Team 2:** [Names 5 and 6]
+
+
 
 ## Product backlog (GitHub Issues)
 1. Browse cafeteria menu
