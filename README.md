@@ -17,7 +17,12 @@ Deliver a usable first version of the cafeteria menu with meal listings, a baske
 | Fedi Adugna (0655/18) | Developer | Development Team 1 |
 | Eyerusalem Atnafu (0599/18) | Developer | Development Team 1 |
 
+## Contributors
 
+- Frehiwet Nanes
+- Frehiwot Belay
+- Fedi Adugna
+- Eyerusalem Atenafu
 
 
 ## Product backlog (GitHub Issues)
