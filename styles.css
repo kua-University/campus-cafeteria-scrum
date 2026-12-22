@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+:root { font-family: Inter, Arial, sans-serif; color: #24312b; background: #f6f7f2; }
+body { margin: 0; }
+.topbar { display:flex; justify-content:space-between; align-items:center; padding:22px max(6vw,24px); background:#fff; border-bottom:1px solid #e6e9e1; }
+h1,h2,p { margin-top:0; }
+h1 { margin-bottom:0; font-size:1.45rem; }
+.eyebrow { color:#66816d; font-size:.72rem; letter-spacing:.14em; font-weight:700; margin-bottom:7px; }
+.basket-link { color:#fff; background:#2e6547; padding:11px 16px; border-radius:999px; text-decoration:none; font-weight:700; }
+.basket-link span { background:#fff; color:#2e6547; padding:2px 7px; border-radius:20px; margin-left:5px; }
+main { width:min(1000px,88vw); margin:35px auto 70px; }
+.intro { background:#e5eee3; border-radius:22px; padding:38px; margin-bottom:42px; }
+.intro h2 { font-size:clamp(2rem,5vw,3.4rem); max-width:600px; margin-bottom:10px; }
+.intro p:last-child { color:#52665a; margin-bottom:0; }
+.section-heading { display:flex; justify-content:space-between; align-items:baseline; gap:12px; }
+.section-heading p { color:#718078; }
+.menu-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; }
+.meal { background:#fff; border:1px solid #e7eae3; border-radius:16px; padding:20px; }
+.meal .emoji { font-size:2.5rem; }
+.meal h3 { margin:12px 0 6px; }
+.meal p { color:#68756d; min-height:42px; }
+.meal-bottom { display:flex; justify-content:space-between; align-items:center; gap:10px; }
+button { border:0; cursor:pointer; font:inherit; font-weight:700; border-radius:9px; padding:10px 13px; }
+.add { background:#e5eee3; color:#28543b; }
+.basket-section { margin-top:48px; background:#fff; padding:25px; border-radius:18px; border:1px solid #e7eae3; }
+.basket-items { display:grid; gap:10px; }
+.basket-line { display:flex; justify-content:space-between; align-items:center; gap:12px; border-bottom:1px solid #edf0ea; padding:10px 0; }
+.basket-line button { background:#f3e8e4; color:#884c3b; margin-left:6px; }
+.total-row { display:flex; justify-content:space-between; padding:20px 0; font-size:1.1rem; }
+.primary { background:#2e6547; color:white; }
+.primary:disabled { opacity:.45; cursor:not-allowed; }
+.empty,.message { color:#718078; }
+footer { text-align:center; color:#78847d; padding:24px; }
+@media(max-width:560px) { .topbar { align-items:flex-start; gap:14px; } .intro { padding:25px; } .section-heading { display:block; } }
