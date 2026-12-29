@@ -103,14 +103,12 @@ Our repository (`campus-cafeteria-scrum`) contains:
 
 ```mermaid
 flowchart LR
-    Member([Member])
-    Librarian([Librarian])
-    subgraph Library Management System
-        UC1((Borrow Book))
-        UC2((Return Book))
-        UC3((Search Catalog))
-        UC4((Add Book))
-    end
+    Member[Member]
+    Librarian[Librarian]
+    UC1([Borrow Book])
+    UC2([Return Book])
+    UC3([Search Catalog])
+    UC4([Add Book])
     Member --- UC1
     Member --- UC2
     Member --- UC3
